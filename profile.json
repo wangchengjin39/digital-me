@@ -1,0 +1,25 @@
+{
+  "name": "Jensen Wang",
+  "focus": [
+    "先进封装热设计与热力耦合仿真",
+    "电子设备散热与计算流体力学（CFD）",
+    "焊接传热与 Python 仿真数据分析"
+  ],
+  "projects": [
+    {
+      "title": "移动高斯热源下的板材导热",
+      "summary": "用 Ansys Mechanical 和 Python 比较两种焊速下的温度历程。在相同功率和路径下，仿真中较慢的热源让测点峰温更高、出现更晚。",
+      "url": "https://github.com/wangchengjin39/moving-gaussian-heat-transfer"
+    },
+    {
+      "title": "200 W 风冷散热器方案对比",
+      "summary": "用 Fluent 比较 9 片与 18 片鳍片。固定流量时，18 片方案的峰温更低。引入同款风扇的性能曲线后，9 片方案获得更大风量，峰温反而更低。",
+      "url": "https://github.com/wangchengjin39/heatsink-cfd-comparison"
+    },
+    {
+      "title": "均热设计对热点定位的影响",
+      "summary": "考察降低峰温对热点定位的影响。增强均热后，原测点更难区分两个发热位置。在假定 ±0.10 ℃ 测温误差的仿真中，调整测点和阈值后可重新区分。",
+      "url": "https://github.com/wangchengjin39/heat-spreader-hotspot-study"
+    }
+  ]
+}
